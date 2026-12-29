@@ -1,3 +1,11 @@
+## Copyright and License
+
+Copyright © 2026 Annabathula.Jayasri Bhavani. All Rights Reserved.
+
+This project is my original work. The source code, design, and project materials may not be copied, modified, redistributed, or used commercially without my prior written permission.
+
+For permission to use this project, please contact the author.
+
 #  Number Guessing Game
 
 An interactive Number Guessing Game developed using Python and Kivy. This project is also packaged as an Android application.
